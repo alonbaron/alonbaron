@@ -25,7 +25,7 @@
 <text x="48" y="398" class="s g">founder and developer</text>
 <text x="296" y="372" textLength="144">Medusa Dynamics</text>
 <text x="296" y="398" class="s g">TenderTrack, NUMRA, PawPals</text>
-<text x="952" y="372" class="s g" text-anchor="end">live</text>
+<text x="952" y="372" class="s g" text-anchor="end">shipped</text>
 <path class="rule" d="M48 426.5H952"/>
 <g transform="translate(48 472) scale(.8 1)"><text class="h">MARKETPLACE</text></g>
 <text x="48" y="498" class="s g">for Claude Code</text>
