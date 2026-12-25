@@ -1,10 +1,14 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Alon Baron — Software Developer · CS student · heading toward DevOps" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img alt="Alon Baron — Software Developer · CS student · heading toward DevOps" src="./assets/hero.svg" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/alonbaron/claude-skills"><img alt="alon-skills — v3.3.0" src="https://img.shields.io/badge/alon--skills-v3.3.0-125190?style=flat-square&labelColor=0E1024"></a>&nbsp;
-  <a href="https://github.com/alonbaron/claude-skills#-evals"><img alt="alon-skills evals: 19/19 passing" src="https://img.shields.io/badge/evals-19%2F19_passing-067647?style=flat-square&labelColor=0E1024"></a>&nbsp;
+  <a href="https://github.com/alonbaron/claude-skills"><img alt="alon-skills — v3.5.0" src="https://img.shields.io/badge/alon--skills-v3.5.0-125190?style=flat-square&labelColor=0E1024"></a>&nbsp;
+  <a href="https://github.com/alonbaron/claude-skills#-evals"><img alt="alon-skills evals: 31/31 passing" src="https://img.shields.io/badge/evals-31%2F31_passing-067647?style=flat-square&labelColor=0E1024"></a>&nbsp;
   <a href="https://github.com/alonbaron/dogsocial"><img alt="PawPals — source" src="https://img.shields.io/badge/PawPals-source-4174A6?style=flat-square&labelColor=0E1024"></a>&nbsp;
   <a href="https://github.com/alonbaron"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-alonbaron-125190?style=flat-square&labelColor=0E1024&logo=github&logoColor=white"></a>&nbsp;
   <a href="https://www.linkedin.com/in/alonbaron/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-alonbaron-0A66C2?style=flat-square&labelColor=0E1024&logo=linkedin&logoColor=white"></a>&nbsp;
@@ -26,18 +30,24 @@
 
 ---
 
-## ◢ claude-skills — two Claude Code plugins
+## ◢ claude-skills — seven Claude Code skills and a build loop
 
 <p align="center">
-  <a href="https://github.com/alonbaron/claude-skills"><img src="./assets/alon-skills-card.svg" width="100%" alt="alon-skills card: six Claude Code skills and a build loop, one selected eval case per skill, scored with and without the plugin"></a>
+  <a href="https://github.com/alonbaron/claude-skills">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/alon-skills-card.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/alon-skills-card-light.svg">
+      <img alt="alon-skills card: seven Claude Code skills and a build loop, one selected eval case per skill, scored with and without the plugin" src="./assets/alon-skills-card.svg" width="100%">
+    </picture>
+  </a>
 </p>
 
-**[claude-skills](https://github.com/alonbaron/claude-skills)** is a Claude Code plugin marketplace (MIT) with two plugins. **alon-skills** packages how I build software into six skills and one workflow, measured with and without the plugin. **workflow-watch 0.11** is a live tracker in a side pane beside the chat. Both work in the Claude Code CLI and the VS Code extension, tested on macOS and Windows.
+**[claude-skills](https://github.com/alonbaron/claude-skills)** is a Claude Code plugin marketplace (MIT) with one plugin. **alon-skills** packages how I build software into seven skills and one workflow, measured with and without the plugin. It works in the Claude Code CLI and the VS Code extension, tested on macOS and Windows.
 
-- **Six skills.** **architect** writes the design docs before the code. **review-swarm** runs seven parallel specialist reviewers, then verifiers that try to refute each finding, and returns a ranked `file:line` report. **ask-the-council** seats advisors who are made to disagree, then commits to one recommendation with the tradeoff named. **prompt-generator** turns a vague ask into a rigorous agent prompt, and **up-to-date** runs a read-only repo preflight before work starts. **ponytail** keeps solutions minimal; it's vendored from [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (MIT). Each skill fires on the shape of the task and has a written boundary for when to stay quiet.
-- **Build loop.** `/alon-skills:build-loop` works through a `TODO_WORKFLOW.md` one row at a time without supervision: plan → spec → build → independent review lenses → fix → close. Every stage is a fresh subagent on the model tier that fits the job, and state lives in the repo, not the chat.
-- **workflow-watch 0.11.** A separate plugin that follows the session live in a side pane beside the chat: turns, skills fired, subagents, commits and workflow stages, plus an oversight console with the agent's plan, the decisions left to you, test runs, files edited, review outcomes and usage meters.
-- **Evals.** 19 behavioral cases in a `claude plugin eval` suite, each run with and without the plugin. All 19 pass at the 0.7 threshold on Fable 5.2. Across 120 trigger prompts (run on Fable 5.1), each skill fired on 75 to 100% of the runs meant for it and never on the ones meant for another skill.
+- **Seven skills.** **architect** writes the design docs before the code. **review-swarm** runs seven parallel specialist reviewers, then verifiers that try to refute each finding, and returns a ranked `file:line` report. **ask-the-council** seats advisors who are made to disagree, then commits to one recommendation with the tradeoff named. **prompt-generator** turns a vague ask into a rigorous agent prompt, and **up-to-date** runs a read-only repo preflight before work starts. **ponytail** keeps solutions minimal; it's vendored from [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (MIT). **improve** takes one problem that hit two different tasks or sessions, reproduces it with a new failing case, makes the smallest fix and opens a PR for me to merge. Each skill fires on the shape of the task and has a written boundary for when to stay quiet.
+- **Build loop.** `/alon-skills:build-loop` works through a `TODO_WORKFLOW.md` one row at a time without supervision: plan → spec → build → independent review lenses → fix → verify → close. Every stage is a fresh subagent on the model tier that fits the job, and state lives in the repo, not the chat.
+- **Weekly improve run.** A `SessionStart` hook can start one capped **improve** run every 7 days. It's off until you set it up. If no problem repeated, no session starts.
+- **Evals.** 31 behavioral cases in a `claude plugin eval` suite, built to run with and without the plugin. With the plugin, all 31 pass at the 0.7 threshold on Fable 5.2, each in its latest run. Across 120 trigger prompts, each of the other six skills fired on 75 to 100% of the runs meant for it and never on a prompt that shouldn't trigger it. Those ran on Fable 5.1, before v3.3 shortened the skill descriptions and before **improve** existed.
 
 | Eval case | With the plugin | Without |
 |:---|:---:|:---:|
@@ -46,13 +56,14 @@
 | **ask-the-council** reaching a verdict and handing off the build | **1.00** | 0.33 |
 | **architect** speccing a feature from scratch | **1.00** | 0.40 |
 | **up-to-date** on a branch that was never pushed | **1.00** | 0.75 |
+| **prompt-generator** handing a small build-loop row to a coding agent | **1.00** | 0.31 |
+| **improve** picking the failure that repeats out of a log | **1.00** | 0.17 |
 
-<sub>One selected eval case per skill — the cases with the clearest uplift. Some cases score the same without the plugin because they test when a skill should stay quiet; the [full table](https://github.com/alonbaron/claude-skills#-evals) has all 19.</sub>
+<sub>One selected eval case per skill, not an average. Some cases score the same without the plugin because they test when a skill should stay quiet; the [full table](https://github.com/alonbaron/claude-skills#-evals) has all 31.</sub>
 
 ```text
 /plugin marketplace add alonbaron/claude-skills
 /plugin install alon-skills@alonbaron
-/plugin install workflow-watch@alonbaron
 ```
 `Claude Code` · `agentic workflows` · `evals` · `MIT` · **[Source & releases →](https://github.com/alonbaron/claude-skills)**
 
@@ -63,10 +74,18 @@
 <table width="100%">
 <tr>
 <td width="50%" align="center">
-<img src="./assets/numra-card.svg" width="100%" alt="NUMRA — real-time classroom math racing">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/numra-card.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/numra-card-light.svg">
+  <img alt="NUMRA — real-time classroom math racing" src="./assets/numra-card.svg" width="100%">
+</picture>
 </td>
 <td width="50%" align="center">
-<img src="./assets/pawpals-card.svg" width="100%" alt="PawPals — a social network for dog owners">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pawpals-card.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pawpals-card-light.svg">
+  <img alt="PawPals — a social network for dog owners" src="./assets/pawpals-card.svg" width="100%">
+</picture>
 </td>
 </tr>
 </table>
@@ -108,7 +127,11 @@ My software house where I build and ship production websites, custom systems, an
 ## ◢ How I build
 
 <p align="center">
-  <img src="./assets/architecture.svg" alt="Alon's build loop: model, enforce, observe, evolve" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/architecture-light.svg">
+    <img alt="Alon's build loop: model, enforce, observe, evolve" src="./assets/architecture.svg" width="100%">
+  </picture>
 </p>
 
 - **Model first.** Start with data, flows, and invariants — not framework choices.

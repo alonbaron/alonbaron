@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="445" height="352" viewBox="0 0 445 352" role="img" aria-labelledby="t d">
+<title id="t">NUMRA — real-time classroom math racing</title>
+<desc id="d">Product card for NUMRA, marked offline. A Hebrew-first, server-authoritative real-time classroom math racing platform built with React 19, Spring Boot 4, PostgreSQL, SSE and AWS.</desc>
+<style>
+  text { font-family: "OpenMono Kinky", "IBM Plex Mono", "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; font-size: 16px; fill: #0a0a0a; white-space: pre; }
+  .h { font-family: "OpenMono Kinky", "IBM Plex Mono", "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; font-size: 21px; font-weight: 500; letter-spacing: .04em; }
+  .s { font-size: 14px; }
+  .g { fill: #525252; }
+  .k { fill: #ffffff; font-size: 15px; font-weight: 700; }
+  .rule { stroke: #d4d4d4; }
+</style>
+<rect width="445" height="352" fill="#fafafa"/>
+<rect x=".5" y=".5" width="444" height="351" fill="none" stroke="#dcdcdc"/>
+<text x="421" y="38" class="s g" text-anchor="end">offline</text>
+<path class="wordmark" fill="#1d5bbf" d="M25.8 72V32H34L37.7 51.2V32H45.4V72H37.6L33.6 52V72ZM59 72.4Q54 72.4 51.6 69.6Q49.3 66.8 49.3 61.3V32H57.1V61Q57.1 62 57.2 62.9Q57.3 63.8 57.7 64.4Q58.1 65 59 65Q59.9 65 60.3 64.4Q60.8 63.8 60.9 62.9Q61 62 61 61V32H68.7V61.3Q68.7 66.8 66.4 69.6Q64 72.4 59 72.4ZM72.6 72V32H84.8L88.1 56.4L91.5 32H103.8V72H96.5V43.2L91.9 72H84.7L79.8 43.2V72ZM108.1 72V32H120.4Q123.5 32 125 33.4Q126.6 34.8 127.1 37.3Q127.7 39.8 127.7 43.2Q127.7 46.5 126.8 48.4Q126 50.4 123.7 51.1Q125.6 51.5 126.4 53Q127.1 54.5 127.1 56.9V72H119.2V56.3Q119.2 54.6 118.5 54.2Q117.8 53.8 116.2 53.8V72ZM116.3 46.8H118.2Q119.9 46.8 119.9 43.2Q119.9 40.9 119.5 40.1Q119.1 39.4 118.1 39.4H116.3ZM130 72 133.9 32H147.4L151.2 72H143.7L143.1 65.5H138.3L137.8 72ZM138.9 59.2H142.5L140.7 38.8H140.4Z"/>
+<path fill="#1d5bbf" d="M25.0 96H39.4V94.9H58.7V94.9H67.1V96.0H89.2V96.0H111.4V96L112.4 97V117L111.4 118H90.3V119.1H73.6V118.0H62.5V118.0H46.5V119.1H37.3V119.1H25.0V118L24.0 117V97Z"/>
+<text x="27.7" y="112" class="k" textLength="81">REAL-TIME</text>
+<path fill="#1d5bbf" d="M125.4 96H143.0V95.4H152.0V96.0H173.2V96.0H191.0V94.9H208.9V96.0H226.8V96.0H231.0V96L232.0 97V117L231.0 118H210.6V118.0H192.5V119.1H174.7V119.1H162.5V119.1H138.7V118.6H125.4V118L124.4 117V97Z"/>
+<text x="128.7" y="112" class="k" textLength="99">MULTIPLAYER</text>
+<text x="24" y="146">Real-time classroom math racing</text>
+<text x="24" y="170" class="s g" textLength="344.4">server-authoritative engine, Hebrew-first</text>
+<path class="rule" d="M24 194.5H421"/>
+<g transform="translate(24 226) scale(.8 1)"><text class="h">THE CORE</text></g>
+<text x="146" y="226" class="s g">server-authoritative state,</text>
+<text x="146" y="248" class="s g">scoring, catch-up, rankings</text>
+<path class="rule" d="M24 270.5H421"/>
+<g transform="translate(24 302) scale(.8 1)"><text class="h">THE STACK</text></g>
+<text x="146" y="302" class="s">React 19, Spring Boot 4,</text>
+<text x="146" y="324" class="s">PostgreSQL, SSE, AWS</text>
+</svg>
