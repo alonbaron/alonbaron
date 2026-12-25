@@ -75,9 +75,9 @@
 **[harness](https://github.com/alonbaron/harness)** is my own agent harness: a TypeScript orchestrator that runs the alon-skills build loop as unmodified `claude -p` stages inside Docker Sandboxes (`sbx`) microVMs.
 
 - **Bounded runs.** Each run can have a cost cap and a time cap, and a usage gate checks the plan window before anything starts. Every stage gets a row in a run ledger, which exports to OpenTelemetry traces.
-- **Held-out checkers.** The eval's three tasks each have a checker no run ever sees, and a finished run is scored in a separate sandbox. This is v0.1.0: the checkers and the scorer are built, but I haven't made an eval run yet, so there are no scores to show.
+- **Held-out checkers.** The eval's three tasks each have a checker that harness never copies into a run, and a finished run is scored in a separate sandbox. This is v0.1.0: the checkers and the scorer are built, but I haven't made an eval run yet, so there are no scores to show.
 
-`TypeScript` · `Node 24` · `Docker Sandboxes` · `OpenTelemetry` · **[Source →](https://github.com/alonbaron/harness)**
+`TypeScript` · `Node 24+` · `Docker Sandboxes` · `OpenTelemetry` · `MIT` · **[Source →](https://github.com/alonbaron/harness)**
 
 ---
 
