@@ -1,64 +1,29 @@
-<svg width="445" height="275" viewBox="0 0 445 275" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="445" height="352" viewBox="0 0 445 352" role="img" aria-labelledby="t d">
 <title id="t">NUMRA — real-time classroom math racing</title>
-<desc id="d">Light-mode product card for NUMRA, marked shipped and offline. NUMRA is a Hebrew-first, server-authoritative real-time classroom math racing platform built with React 19, Spring Boot 4, PostgreSQL, SSE and AWS.</desc>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="445" y2="275" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="#F6F7FB"/>
-    <stop offset="1" stop-color="#E9EFF8"/>
-  </linearGradient>
-  <radialGradient id="gl" cx="360" cy="50" r="220" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="#8DABCA" stop-opacity=".40"/>
-    <stop offset="1" stop-color="#8DABCA" stop-opacity="0"/>
-  </radialGradient>
-  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#FFFFFF" stop-opacity=".90"/>
-    <stop offset="1" stop-color="#FFFFFF" stop-opacity=".75"/>
-  </linearGradient>
-  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="1" fill="#0E1024" fill-opacity=".07"/>
-  </pattern>
-  <clipPath id="clip"><rect width="445" height="275" rx="20"/></clipPath>
-  <style><![CDATA[
-    .sans { font-family: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace; }
-    .r1 { animation: race 3.2s cubic-bezier(.45,0,.55,1) infinite; }
-    .r2 { animation: race 3.2s cubic-bezier(.45,0,.55,1) .8s infinite; }
-    @keyframes race { 0% { transform: translateX(0); opacity: 0; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { transform: translateX(310px); opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .r1, .r2 { animation: none; opacity: 1; } }
-  ]]></style>
-</defs>
-
-<g clip-path="url(#clip)">
-  <rect width="445" height="275" fill="url(#bg)"/>
-  <rect width="445" height="275" fill="url(#gl)"/>
-  <rect width="445" height="275" fill="url(#dots)"/>
-
-  <g transform="translate(24 22)">
-    <rect width="176" height="24" rx="12" fill="#FFFFFF" stroke="#8DABCA" stroke-opacity=".5"/>
-    <circle cx="14" cy="12" r="3.5" fill="#125190"/>
-    <text x="25" y="16" class="mono" font-size="10" font-weight="700" fill="#125190">REAL-TIME · MULTIPLAYER</text>
-
-    <rect x="332" y="0" width="65" height="24" rx="12" fill="#EEF2F8" stroke="#CBD5E1"/>
-    <text x="364.5" y="15.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#545A75">offline</text>
-
-    <text x="0" y="68" class="sans" font-size="38" font-weight="900" letter-spacing="-1" fill="#0E1024">NUMRA</text>
-    <text x="0" y="92" class="sans" font-size="14.5" font-weight="700" fill="#125190">Real-time classroom math racing</text>
-    <text x="0" y="112" class="sans" font-size="12.5" fill="#545A75">Server-authoritative engine · Hebrew-first</text>
-
-    <!-- Frosted Glass Telemetry Track Box -->
-    <g transform="translate(0 126)">
-      <rect width="397" height="62" rx="14" fill="url(#glass)" stroke="#FFFFFF" stroke-width="1.5"/>
-      <rect x=".75" y=".75" width="395.5" height="60.5" rx="13.25" fill="none" stroke="#125190" stroke-opacity=".12"/>
-      <text x="16" y="20" class="mono" font-size="9.5" font-weight="700" fill="#545A75">SERVER-AUTHORITATIVE STATE · SCORING · CATCH-UP · RANKINGS</text>
-      <line x1="16" y1="34" x2="365" y2="34" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
-      <line x1="16" y1="46" x2="365" y2="46" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 6"/>
-      <g transform="translate(20 34)"><g class="r1"><circle r="4.5" fill="#125190"/></g></g>
-      <g transform="translate(20 46)"><g class="r2"><circle r="4" fill="#4174A6"/></g></g>
-      <rect x="372" y="28" width="6" height="24" rx="2" fill="#125190"/>
-    </g>
-
-    <text x="0" y="216" class="mono" font-size="11" font-weight="600" fill="#0E1024">React 19 <tspan fill="#8DABCA">·</tspan> Spring Boot 4 <tspan fill="#8DABCA">·</tspan> PostgreSQL <tspan fill="#8DABCA">·</tspan> SSE <tspan fill="#8DABCA">·</tspan> AWS</text>
-  </g>
-</g>
-<rect x=".75" y=".75" width="443.5" height="273.5" rx="19.25" fill="none" stroke="#D5E0F0" stroke-width="1.5"/>
+<desc id="d">Product card for NUMRA, marked offline. A Hebrew-first, server-authoritative real-time classroom math racing platform built with React 19, Spring Boot 4, PostgreSQL, SSE and AWS.</desc>
+<style>
+  text { font-family: "OpenMono Kinky", "IBM Plex Mono", "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; font-size: 16px; fill: #f2f2f2; white-space: pre; }
+  .h { font-family: "OpenMono Kinky", "IBM Plex Mono", "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; font-size: 21px; font-weight: 500; letter-spacing: .04em; }
+  .s { font-size: 14px; }
+  .g { fill: #8a8a8a; }
+  .k { fill: #0a0a0a; font-size: 15px; font-weight: 700; }
+  .rule { stroke: #232327; }
+</style>
+<rect width="445" height="352" fill="#0a0a0a"/>
+<text x="421" y="38" class="s g" text-anchor="end">offline</text>
+<path class="wordmark" fill="#7fb3e6" d="M25.8 72V32H34L37.7 51.2V32H45.4V72H37.6L33.6 52V72ZM59 72.4Q54 72.4 51.6 69.6Q49.3 66.8 49.3 61.3V32H57.1V61Q57.1 62 57.2 62.9Q57.3 63.8 57.7 64.4Q58.1 65 59 65Q59.9 65 60.3 64.4Q60.8 63.8 60.9 62.9Q61 62 61 61V32H68.7V61.3Q68.7 66.8 66.4 69.6Q64 72.4 59 72.4ZM72.6 72V32H84.8L88.1 56.4L91.5 32H103.8V72H96.5V43.2L91.9 72H84.7L79.8 43.2V72ZM108.1 72V32H120.4Q123.5 32 125 33.4Q126.6 34.8 127.1 37.3Q127.7 39.8 127.7 43.2Q127.7 46.5 126.8 48.4Q126 50.4 123.7 51.1Q125.6 51.5 126.4 53Q127.1 54.5 127.1 56.9V72H119.2V56.3Q119.2 54.6 118.5 54.2Q117.8 53.8 116.2 53.8V72ZM116.3 46.8H118.2Q119.9 46.8 119.9 43.2Q119.9 40.9 119.5 40.1Q119.1 39.4 118.1 39.4H116.3ZM130 72 133.9 32H147.4L151.2 72H143.7L143.1 65.5H138.3L137.8 72ZM138.9 59.2H142.5L140.7 38.8H140.4Z"/>
+<path fill="#7fb3e6" d="M25.0 96H39.4V94.9H58.7V94.9H67.1V96.0H89.2V96.0H111.4V96L112.4 97V117L111.4 118H90.3V119.1H73.6V118.0H62.5V118.0H46.5V119.1H37.3V119.1H25.0V118L24.0 117V97Z"/>
+<text x="27.7" y="112" class="k" textLength="81">REAL-TIME</text>
+<path fill="#7fb3e6" d="M125.4 96H143.0V95.4H152.0V96.0H173.2V96.0H191.0V94.9H208.9V96.0H226.8V96.0H231.0V96L232.0 97V117L231.0 118H210.6V118.0H192.5V119.1H174.7V119.1H162.5V119.1H138.7V118.6H125.4V118L124.4 117V97Z"/>
+<text x="128.7" y="112" class="k" textLength="99">MULTIPLAYER</text>
+<text x="24" y="146">Real-time classroom math racing</text>
+<text x="24" y="170" class="s g" textLength="344.4">server-authoritative engine, Hebrew-first</text>
+<path class="rule" d="M24 194.5H421"/>
+<g transform="translate(24 226) scale(.8 1)"><text class="h">THE CORE</text></g>
+<text x="146" y="226" class="s g">server-authoritative state,</text>
+<text x="146" y="248" class="s g">scoring, catch-up, rankings</text>
+<path class="rule" d="M24 270.5H421"/>
+<g transform="translate(24 302) scale(.8 1)"><text class="h">THE STACK</text></g>
+<text x="146" y="302" class="s">React 19, Spring Boot 4,</text>
+<text x="146" y="324" class="s">PostgreSQL, SSE, AWS</text>
 </svg>

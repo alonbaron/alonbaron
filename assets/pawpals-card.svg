@@ -1,64 +1,29 @@
-<svg width="445" height="275" viewBox="0 0 445 275" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="445" height="352" viewBox="0 0 445 352" role="img" aria-labelledby="t d">
 <title id="t">PawPals — a social network for dog owners</title>
-<desc id="d">Light-mode product card for PawPals, marked shipped and offline. PawPals is a full-stack social network for dog owners with profiles, posts, follows, reactions and playdate scheduling, built with React, Spring Boot, MySQL, JWT, Railway and Vercel.</desc>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="445" y2="275" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="#F6F7FB"/>
-    <stop offset="1" stop-color="#ECEEF9"/>
-  </linearGradient>
-  <radialGradient id="gl" cx="360" cy="50" r="220" gradientUnits="userSpaceOnUse">
-    <stop offset="0" stop-color="#8DABCA" stop-opacity=".38"/>
-    <stop offset="1" stop-color="#8DABCA" stop-opacity="0"/>
-  </radialGradient>
-  <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#FFFFFF" stop-opacity=".90"/>
-    <stop offset="1" stop-color="#FFFFFF" stop-opacity=".75"/>
-  </linearGradient>
-  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-    <circle cx="2" cy="2" r="1" fill="#0E1024" fill-opacity=".07"/>
-  </pattern>
-  <clipPath id="clip"><rect width="445" height="275" rx="20"/></clipPath>
-  <style><![CDATA[
-    .sans { font-family: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, monospace; }
-  ]]></style>
-</defs>
-
-<g clip-path="url(#clip)">
-  <rect width="445" height="275" fill="url(#bg)"/>
-  <rect width="445" height="275" fill="url(#gl)"/>
-  <rect width="445" height="275" fill="url(#dots)"/>
-
-  <g transform="translate(24 22)">
-    <rect width="164" height="24" rx="12" fill="#FFFFFF" stroke="#8DABCA" stroke-opacity=".5"/>
-    <circle cx="14" cy="12" r="3.5" fill="#4174A6"/>
-    <text x="25" y="16" class="mono" font-size="10" font-weight="700" fill="#125190">FULL-STACK · SOCIAL</text>
-
-    <rect x="332" y="0" width="65" height="24" rx="12" fill="#EEF2F8" stroke="#CBD5E1"/>
-    <text x="364.5" y="15.5" text-anchor="middle" class="mono" font-size="10" font-weight="600" fill="#545A75">offline</text>
-
-    <text x="0" y="68" class="sans" font-size="38" font-weight="900" letter-spacing="-1" fill="#0E1024">PawPals</text>
-    <text x="0" y="92" class="sans" font-size="14.5" font-weight="700" fill="#125190">A social network for dog owners</text>
-    <text x="0" y="112" class="sans" font-size="12.5" fill="#545A75">Profiles · posts · follows · reactions · playdates</text>
-
-    <!-- Frosted Glass Relational Graph Box -->
-    <g transform="translate(0 126)">
-      <rect width="397" height="62" rx="14" fill="url(#glass)" stroke="#FFFFFF" stroke-width="1.5"/>
-      <rect x=".75" y=".75" width="395.5" height="60.5" rx="13.25" fill="none" stroke="#125190" stroke-opacity=".12"/>
-      <text x="16" y="20" class="mono" font-size="9.5" font-weight="700" fill="#545A75">AUTH · RELATIONAL OWNERSHIP · CONCURRENT WRITES · PAGINATION</text>
-      <g stroke="#4174A6" stroke-width="1.5" fill="none">
-        <path d="M32 42 C70 30, 110 30, 148 42"/>
-        <path d="M148 42 C186 52, 226 52, 264 42"/>
-        <path d="M264 42 C302 30, 336 30, 368 42"/>
-      </g>
-      <circle cx="32" cy="42" r="5" fill="#FFFFFF" stroke="#125190" stroke-width="2"/>
-      <circle cx="148" cy="42" r="5" fill="#125190"/>
-      <circle cx="264" cy="42" r="5" fill="#FFFFFF" stroke="#125190" stroke-width="2"/>
-      <circle cx="368" cy="42" r="5" fill="#067647"/>
-    </g>
-
-    <text x="0" y="216" class="mono" font-size="11" font-weight="600" fill="#0E1024">React <tspan fill="#8DABCA">·</tspan> Spring Boot <tspan fill="#8DABCA">·</tspan> MySQL <tspan fill="#8DABCA">·</tspan> JWT <tspan fill="#8DABCA">·</tspan> Railway <tspan fill="#8DABCA">·</tspan> Vercel</text>
-  </g>
-</g>
-<rect x=".75" y=".75" width="443.5" height="273.5" rx="19.25" fill="none" stroke="#D5E0F0" stroke-width="1.5"/>
+<desc id="d">Product card for PawPals, marked offline. A full-stack social network for dog owners with profiles, posts, follows, reactions and playdate scheduling, built with React, Spring Boot, MySQL, JWT, Railway and Vercel.</desc>
+<style>
+  text { font-family: "OpenMono Kinky", "IBM Plex Mono", "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; font-size: 16px; fill: #f2f2f2; white-space: pre; }
+  .h { font-family: "OpenMono Kinky", "IBM Plex Mono", "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; font-size: 21px; font-weight: 500; letter-spacing: .04em; }
+  .s { font-size: 14px; }
+  .g { fill: #8a8a8a; }
+  .k { fill: #0a0a0a; font-size: 15px; font-weight: 700; }
+  .rule { stroke: #232327; }
+</style>
+<rect width="445" height="352" fill="#0a0a0a"/>
+<text x="421" y="38" class="s g" text-anchor="end">offline</text>
+<path class="wordmark" fill="#7fb3e6" d="M25.8 72V32H36.3Q39.7 32 41.6 33.5Q43.5 35 44.4 37.7Q45.2 40.4 45.2 44.2Q45.2 47.8 44.5 50.5Q43.8 53.2 42 54.7Q40.2 56.2 36.9 56.2H33.6V72ZM33.6 49H34.1Q36.3 49 36.8 47.7Q37.3 46.5 37.3 44Q37.3 41.8 36.8 40.5Q36.3 39.3 34.5 39.3H33.6ZM47.5 72 51.3 32H64.9L68.7 72H61.1L60.6 65.5H55.7L55.2 72ZM56.3 59.2H59.9L58.2 38.8H57.8ZM75.1 72 70.8 32H78.6L80.8 57.2L83.1 32H90.5L92.6 57.2L94.8 32H102.7L98.3 72H88.7L86.7 52.8L84.8 72ZM105.9 72V32H116.4Q119.8 32 121.7 33.5Q123.7 35 124.5 37.7Q125.3 40.4 125.3 44.2Q125.3 47.8 124.6 50.5Q123.9 53.2 122.1 54.7Q120.3 56.2 117 56.2H113.7V72ZM113.7 49H114.2Q116.4 49 116.9 47.7Q117.4 46.5 117.4 44Q117.4 41.8 116.9 40.5Q116.4 39.3 114.6 39.3H113.7ZM127.6 72 131.4 32H145L148.8 72H141.2L140.7 65.5H135.8L135.3 72ZM136.4 59.2H140L138.3 38.8H137.9ZM152 72V32H160V65.2H168.3V72ZM180.8 72.4Q175.4 72.4 172.9 69.6Q170.5 66.9 170.5 61V57H178.4V62Q178.4 63.4 178.9 64.2Q179.3 65 180.3 65Q181.4 65 181.8 64.4Q182.3 63.7 182.3 62.3Q182.3 60.4 181.9 59.2Q181.5 58 180.6 56.8Q179.7 55.7 178.1 54.2L174.6 50.8Q170.5 47 170.5 42.1Q170.5 37 172.9 34.3Q175.3 31.6 179.8 31.6Q185.3 31.6 187.6 34.6Q189.9 37.5 189.9 43.5H181.8V40.7Q181.8 39.9 181.3 39.5Q180.8 39 180 39Q179.1 39 178.6 39.5Q178.2 40.1 178.2 40.9Q178.2 41.8 178.6 42.7Q179.1 43.7 180.4 45L185.1 49.4Q186.4 50.7 187.6 52.2Q188.8 53.7 189.5 55.6Q190.2 57.5 190.2 60.3Q190.2 66 188.1 69.2Q186 72.4 180.8 72.4Z"/>
+<path fill="#7fb3e6" d="M25.0 96H34.8V95.4H50.3V95.4H63.2V96.0H73.8V95.4H95.6V96.0H102.7V96.0H113.1V96.0H121.0V96L122.0 97V117L121.0 118H106.3V118.0H94.3V118.0H78.4V119.1H71.2V119.1H53.3V118.0H42.5V118.6H29.9V118.0H25.0V118L24.0 117V97Z"/>
+<text x="28" y="112" class="k" textLength="90">FULL-STACK</text>
+<path fill="#7fb3e6" d="M135.0 96H157.1V96.0H178.8V96.0H192.6V96L193.6 97V117L192.6 118H184.3V119.1H168.3V119.1H157.6V118.0H136.9V119.1H135.0V118L134.0 117V97Z"/>
+<text x="136.8" y="112" class="k" textLength="54">SOCIAL</text>
+<text x="24" y="146">A social network for dog owners</text>
+<text x="24" y="170" class="s g" textLength="386.4">profiles, posts, follows, reactions, playdates</text>
+<path class="rule" d="M24 194.5H421"/>
+<g transform="translate(24 226) scale(.8 1)"><text class="h">THE CORE</text></g>
+<text x="146" y="226" class="s g">auth, relational ownership,</text>
+<text x="146" y="248" class="s g">concurrent writes, pagination</text>
+<path class="rule" d="M24 270.5H421"/>
+<g transform="translate(24 302) scale(.8 1)"><text class="h">THE STACK</text></g>
+<text x="146" y="302" class="s">React, Spring Boot, MySQL,</text>
+<text x="146" y="324" class="s">JWT, Railway, Vercel</text>
 </svg>

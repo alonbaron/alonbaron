@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="624" viewBox="0 0 1000 624" role="img" aria-labelledby="t d">
+<title id="t">Alon's build loop: model, enforce, observe, evolve</title>
+<desc id="d">Four stages in a loop: 01 Model first (data, flows, invariants; before framework choices), 02 Enforce at core (rules, boundaries, tests; guarded where tested), 03 Failure paths (load, edge cases, errors; designed deliberately), 04 Evolve (small, reversible changes; over impressive rewrites), then back to the model.</desc>
+<style>
+  text { font-family: "OpenMono Kinky", "IBM Plex Mono", "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; font-size: 16px; fill: #0a0a0a; white-space: pre; }
+  .h { font-family: "OpenMono Kinky", "IBM Plex Mono", "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", "Liberation Mono", monospace; font-size: 21px; font-weight: 500; letter-spacing: .04em; }
+  .s { font-size: 14px; }
+  .g { fill: #525252; }
+  .k { fill: #ffffff; font-size: 15px; font-weight: 700; }
+  .rule { stroke: #d4d4d4; }
+  .w { fill: none; stroke: #666666; }
+  .l { fill: none; stroke: #1d5bbf; stroke-width: 1.5; }
+</style>
+<defs><marker id="g" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#525252"/></marker><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#1d5bbf"/></marker></defs>
+<rect width="1000" height="624" fill="#fafafa"/>
+<rect x=".5" y=".5" width="999" height="623" fill="none" stroke="#dcdcdc"/>
+<text x="952" y="48" class="s g" text-anchor="end">model &gt; enforce &gt; observe &gt; evolve</text>
+<path class="wordmark" fill="#1d5bbf" d="M49.8 104V64H57.7V78.3H61.5V64H69.5V104H61.5V85.9H57.7V104ZM83.3 104.4Q78.5 104.4 76 101.5Q73.5 98.6 73.5 93.1V74.1Q73.5 69 76 66.3Q78.5 63.6 83.3 63.6Q88.2 63.6 90.7 66.3Q93.2 69 93.2 74.1V93.1Q93.2 98.6 90.7 101.5Q88.1 104.4 83.3 104.4ZM83.4 97Q85.2 97 85.2 93.5V74Q85.2 71 83.5 71Q81.5 71 81.5 74V93.5Q81.5 95.4 81.9 96.2Q82.4 97 83.4 97ZM100.4 104 96.1 64H103.9L106.1 89.2L108.4 64H115.8L117.9 89.2L120.1 64H128L123.6 104H114L112 84.8L110.1 104ZM142.5 104V64H150.2V104ZM165.9 104V64H176.8Q181.1 64 183.1 66.1Q185.1 68.2 185.1 73.1V74.9Q185.1 77.7 184.1 79.5Q183.1 81.2 181 81.8Q183.7 82.4 184.7 84.9Q185.6 87.5 185.6 91.1Q185.6 95 184.8 97.9Q184.1 100.8 182.2 102.4Q180.3 104 176.8 104ZM173.8 79.1H175.4Q176.5 79.1 176.8 78.2Q177.1 77.3 177.1 76.1V72.1Q177.1 70.2 175.4 70.2H173.8ZM174.6 97Q177.7 97 177.7 94V89Q177.7 87.3 177.2 86.3Q176.6 85.3 175.2 85.3H173.8V96.9Q174.3 97 174.6 97ZM198.3 104.4Q193.3 104.4 190.9 101.6Q188.5 98.8 188.5 93.3V64H196.3V93Q196.3 94 196.4 94.9Q196.5 95.8 196.9 96.4Q197.4 97 198.3 97Q199.2 97 199.6 96.4Q200 95.8 200.1 94.9Q200.2 94 200.2 93V64H208V93.3Q208 98.8 205.6 101.6Q203.3 104.4 198.3 104.4ZM211.5 104V64H219.2V104ZM223.2 104V64H231.2V97.2H239.4V104ZM242.5 104V64H253.5Q257.8 64 260 66.4Q262.2 68.8 262.2 73.4V92.1Q262.2 97.8 260.2 100.9Q258.2 104 253.2 104ZM250.5 96.9H251.9Q254.1 96.9 254.1 94.8V74.2Q254.1 72.2 253.6 71.6Q253.1 71 251.4 71H250.5Z"/>
+<text x="48" y="152" textLength="326.4">build the model. define the rules.</text>
+<path fill="#1d5bbf" d="M385.0 136H399.6V136.0H407.2V134.9H416.7V136.0H430.5V135.4H438.5V134.9H461.7V135.4H478.4V135.4H499.8V134.9H521.4V136.0H529.0V136L530.0 137V157L529.0 158H508.3V158.0H489.2V158.0H473.9V159.1H461.9V158.0H446.9V158.6H439.5V159.1H419.5V158.0H399.1V158.6H385.0V158L384.0 157V137Z"/>
+<text x="389.5" y="152" class="k" textLength="135">WRITE THE CODE.</text>
+<path class="rule" d="M48 194.5H952"/>
+<g transform="translate(48 240) scale(.8 1)"><text class="h">MODEL</text></g>
+<text x="48" y="266" class="s g">01</text>
+<text x="320" y="240">Model first</text>
+<text x="320" y="266" class="s g">before framework choices</text>
+<text x="620" y="240" class="g">data, flows, invariants</text>
+<path class="w" marker-end="url(#g)" d="M300 246V322"/>
+<path class="rule" d="M48 294.5H952"/>
+<g transform="translate(48 340) scale(.8 1)"><text class="h">ENFORCE</text></g>
+<text x="48" y="366" class="s g">02</text>
+<text x="320" y="340">Enforce at core</text>
+<text x="320" y="366" class="s g">guarded where tested</text>
+<text x="620" y="340" class="g">rules, boundaries, tests</text>
+<path class="w" marker-end="url(#g)" d="M300 346V422"/>
+<path class="rule" d="M48 394.5H952"/>
+<g transform="translate(48 440) scale(.8 1)"><text class="h">OBSERVE</text></g>
+<text x="48" y="466" class="s g">03</text>
+<text x="320" y="440">Failure paths</text>
+<text x="320" y="466" class="s g">designed deliberately</text>
+<text x="620" y="440" class="g">load, edge cases, errors</text>
+<path class="w" marker-end="url(#g)" d="M300 446V522"/>
+<path class="rule" d="M48 494.5H952"/>
+<g transform="translate(48 540) scale(.8 1)"><text class="h">EVOLVE</text></g>
+<text x="48" y="566" class="s g">04</text>
+<text x="320" y="540">Evolve</text>
+<text x="320" y="566" class="s g">over impressive rewrites</text>
+<text x="620" y="540" class="g">small, reversible changes</text>
+<path class="l" marker-end="url(#a)" d="M300 546V588H24V210H300V235H312"/>
+</svg>
